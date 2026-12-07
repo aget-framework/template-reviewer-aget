@@ -1,7 +1,7 @@
 # Reviewer Template Scope Boundaries
 
 **Template**: template-reviewer-aget
-**Version**: 3.38.0
+**Version**: 3.39.0
 **Date**: 2025-12-27
 
 ---
