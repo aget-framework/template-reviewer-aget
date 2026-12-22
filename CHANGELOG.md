@@ -1,5 +1,18 @@
 # Changelog
 
+## [3.40.0] - 2026-12-22
+
+### Fixed
+
+- `scripts/fleet_scope.py`: the MD5 file fingerprint is marked `usedforsecurity=False`, so Bandit rule B324 no longer reports it. The fingerprint value is unchanged.
+
+### Changed
+
+- CI runs the tests with `python -m pytest`, so shared test fixtures can be imported.
+- Advanced the template's framework version from v3.39.1 to v3.40.0.
+
+No breaking change. For framework changes, see the [core v3.40.0 release notes](https://github.com/aget-framework/aget/blob/v3.40.0/release-notes/v3.40.0.md).
+
 ## [3.39.1] - 2026-12-18
 
 ### Fixed
